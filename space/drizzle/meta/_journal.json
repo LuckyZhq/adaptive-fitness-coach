@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796601605735,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796601605735,
+      "tag": "0002_checkins_and_measurements",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796604709093,
+      "tag": "0003_add_daily_health_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1796609196979,
+      "tag": "0004_add_exercise_sets_feedback_advice_log",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796609456529,
+      "tag": "0005_relax_exercise_sets_add_session_fields",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1796612446773,
+      "tag": "0006_add_app_meta_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1796612947021,
+      "tag": "0007_add_sleep_detail_fields_to_daily_health",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1796616671933,
+      "tag": "0008_add_advice_display_fields",
+      "breakpoints": true
+    }
+  ]
+}

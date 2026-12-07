@@ -1,0 +1,30 @@
+# 凭据与令牌（绝不提交）
+private/
+garmin-token/
+.env
+*.pem
+*.key
+
+# 个人健康数据与数据库
+*.db
+*.sqlite
+integration/raw/
+integration/out/
+integration/backups/
+audits/
+
+# 依赖与构建产物
+node_modules/
+.venv/
+__pycache__/
+dist/
+dist-cvm/
+.bun-cache/
+*.tsbuildinfo
+bun.lock
+
+# 日志与备份压缩包
+*.log
+*.zip
+*.tar.gz
+*.tgz

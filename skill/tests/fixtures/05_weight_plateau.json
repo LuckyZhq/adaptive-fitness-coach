@@ -1,0 +1,316 @@
+{
+ "as_of": "2026-12-06",
+ "wellness": [
+  {
+   "date": "2026-11-09",
+   "sleep_hours": 7.28,
+   "sleep_score": 82,
+   "hrv_ms": 57.2,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-10",
+   "sleep_hours": 7.07,
+   "sleep_score": 82,
+   "hrv_ms": 58.3,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-11",
+   "sleep_hours": 7.34,
+   "sleep_score": 82,
+   "hrv_ms": 61.1,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-12",
+   "sleep_hours": 7.44,
+   "sleep_score": 82,
+   "hrv_ms": 57.5,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-13",
+   "sleep_hours": 7.15,
+   "sleep_score": 82,
+   "hrv_ms": 57.2,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-14",
+   "sleep_hours": 7.03,
+   "sleep_score": 82,
+   "hrv_ms": 60.0,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-15",
+   "sleep_hours": 6.92,
+   "sleep_score": 82,
+   "hrv_ms": 58.2,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-16",
+   "sleep_hours": 7.29,
+   "sleep_score": 82,
+   "hrv_ms": 60.3,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-17",
+   "sleep_hours": 7.03,
+   "sleep_score": 82,
+   "hrv_ms": 60.5,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-18",
+   "sleep_hours": 7.39,
+   "sleep_score": 82,
+   "hrv_ms": 57.0,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-19",
+   "sleep_hours": 7.38,
+   "sleep_score": 82,
+   "hrv_ms": 61.2,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-20",
+   "sleep_hours": 7.1,
+   "sleep_score": 82,
+   "hrv_ms": 57.9,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-21",
+   "sleep_hours": 7.47,
+   "sleep_score": 82,
+   "hrv_ms": 59.0,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-22",
+   "sleep_hours": 6.96,
+   "sleep_score": 82,
+   "hrv_ms": 57.6,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-23",
+   "sleep_hours": 7.41,
+   "sleep_score": 82,
+   "hrv_ms": 60.6,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-24",
+   "sleep_hours": 7.38,
+   "sleep_score": 82,
+   "hrv_ms": 61.4,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-25",
+   "sleep_hours": 7.22,
+   "sleep_score": 82,
+   "hrv_ms": 62.8,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-26",
+   "sleep_hours": 7.13,
+   "sleep_score": 82,
+   "hrv_ms": 60.3,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-27",
+   "sleep_hours": 7.4,
+   "sleep_score": 82,
+   "hrv_ms": 60.7,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-28",
+   "sleep_hours": 7.42,
+   "sleep_score": 82,
+   "hrv_ms": 60.5,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-29",
+   "sleep_hours": 7.32,
+   "sleep_score": 82,
+   "hrv_ms": 57.3,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-11-30",
+   "sleep_hours": 7.04,
+   "sleep_score": 82,
+   "hrv_ms": 58.7,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-12-01",
+   "sleep_hours": 6.95,
+   "sleep_score": 82,
+   "hrv_ms": 58.4,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-12-02",
+   "sleep_hours": 6.96,
+   "sleep_score": 82,
+   "hrv_ms": 58.7,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-12-03",
+   "sleep_hours": 7.28,
+   "sleep_score": 82,
+   "hrv_ms": 59.2,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-12-04",
+   "sleep_hours": 7.12,
+   "sleep_score": 82,
+   "hrv_ms": 58.3,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-12-05",
+   "sleep_hours": 7.06,
+   "sleep_score": 82,
+   "hrv_ms": 62.6,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  },
+  {
+   "date": "2026-12-06",
+   "sleep_hours": 7.29,
+   "sleep_score": 82,
+   "hrv_ms": 60.7,
+   "resting_hr": 54,
+   "body_battery_high": 85,
+   "stress_avg": 38,
+   "steps": 8500,
+   "weight_kg": 79.5
+  }
+ ],
+ "config": {
+  "weight_target_rate_kg_per_week": -0.4
+ }
+}

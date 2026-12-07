@@ -1,0 +1,160 @@
+{
+ "exercises": {
+  "bench press": {
+   "kind": "upper",
+   "compound": true,
+   "rep_range": [
+    8,
+    12
+   ],
+   "min_increment_kg": 2.5,
+   "muscle_group": "chest",
+   "sessions": [
+    {
+     "date": "2026-11-23",
+     "sets": [
+      {
+       "reps": 12,
+       "weight_kg": 57.5,
+       "rir": 2
+      },
+      {
+       "reps": 11,
+       "weight_kg": 57.5,
+       "rir": 2
+      },
+      {
+       "reps": 10,
+       "weight_kg": 57.5,
+       "rir": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "sets": [
+      {
+       "reps": 12,
+       "weight_kg": 57.5,
+       "rir": 2
+      },
+      {
+       "reps": 12,
+       "weight_kg": 57.5,
+       "rir": 2
+      },
+      {
+       "reps": 11,
+       "weight_kg": 57.5,
+       "rir": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "sets": [
+      {
+       "reps": 12,
+       "weight_kg": 60,
+       "rir": 2
+      },
+      {
+       "reps": 12,
+       "weight_kg": 60,
+       "rir": 1
+      },
+      {
+       "reps": 12,
+       "weight_kg": 60,
+       "rir": 1
+      }
+     ]
+    }
+   ]
+  },
+  "back squat": {
+   "kind": "lower",
+   "compound": true,
+   "rep_range": [
+    5,
+    8
+   ],
+   "min_increment_kg": 2.5,
+   "muscle_group": "quads",
+   "sessions": [
+    {
+     "date": "2026-11-23",
+     "sets": [
+      {
+       "reps": 8,
+       "weight_kg": 80,
+       "rir": 2
+      },
+      {
+       "reps": 7,
+       "weight_kg": 80,
+       "rir": 2
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "sets": [
+      {
+       "reps": 8,
+       "weight_kg": 80,
+       "rir": 2
+      },
+      {
+       "reps": 7,
+       "weight_kg": 80,
+       "rir": 2
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "sets": [
+      {
+       "reps": 8,
+       "weight_kg": 80,
+       "rir": 1
+      },
+      {
+       "reps": 7,
+       "weight_kg": 80,
+       "rir": 2
+      }
+     ]
+    }
+   ]
+  },
+  "dumbbell curl": {
+   "kind": "isolation",
+   "compound": false,
+   "rep_range": [
+    10,
+    15
+   ],
+   "min_increment_kg": 1.0,
+   "muscle_group": "biceps",
+   "sessions": [
+    {
+     "date": "2026-12-06",
+     "sets": [
+      {
+       "reps": 15,
+       "weight_kg": 12,
+       "rir": 1
+      },
+      {
+       "reps": 14,
+       "weight_kg": 12,
+       "rir": 1
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

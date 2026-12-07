@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+  --font-sans: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #eceae6;
+  --surface: #f7f5f1;
+  --surface-2: #e3e0d9;
+  --text: #16191d;
+  --dim: #5f666e;
+  --border: #cfccc4;
+  --accent: #e8490f;
+  --accent-dim: #b93a0c;
+  --teal: #14856c;
+  /* Sleep page: dark night card + one shared low-saturation stage
+     palette (deep / light / REM / awake), used in both color schemes. */
+  --night-bg: #202c3f;
+  --night-surface: #2b3a52;
+  --night-track: #354863;
+  --night-text: #eef2f7;
+  --night-dim: #a9bccd;
+  --stage-deep: #3a5a84;
+  --stage-light: #7d9bbd;
+  --stage-rem: #4f9182;
+  --stage-awake: #c08552;
+  --radius: 10px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16191d;
+    --surface: #23272e;
+    --surface-2: #2c313a;
+    --text: #f2f3f4;
+    --dim: #9aa3ad;
+    --border: #3a4048;
+    --accent: #ff6a2b;
+    --accent-dim: #ff8a54;
+    --teal: #2fbf9f;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* Phone tap targets: at least 32px tall. */
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+}

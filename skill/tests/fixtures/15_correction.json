@@ -1,0 +1,47 @@
+{
+ "exercises": {
+  "back squat": {
+   "kind": "lower",
+   "compound": true,
+   "rep_range": [
+    5,
+    8
+   ],
+   "min_increment_kg": 2.5,
+   "muscle_group": "quads",
+   "sessions": [
+    {
+     "date": "2026-11-30",
+     "sets": [
+      {
+       "reps": 8,
+       "weight_kg": 80,
+       "rir": 2
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "sets": [
+      {
+       "reps": 8,
+       "weight_kg": 82.5,
+       "rir": 2
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "superseded": true,
+     "sets": [
+      {
+       "reps": 8,
+       "weight_kg": 120,
+       "rir": 0
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

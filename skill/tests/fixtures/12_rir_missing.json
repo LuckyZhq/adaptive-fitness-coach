@@ -1,0 +1,29 @@
+{
+ "exercises": {
+  "bench press": {
+   "kind": "upper",
+   "compound": true,
+   "rep_range": [
+    8,
+    12
+   ],
+   "min_increment_kg": 2.5,
+   "muscle_group": "chest",
+   "sessions": [
+    {
+     "date": "2026-12-06",
+     "sets": [
+      {
+       "reps": 12,
+       "weight_kg": 60
+      },
+      {
+       "reps": 12,
+       "weight_kg": 60
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
